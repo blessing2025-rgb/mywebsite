@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://blessing2025-rgb.github.io/mywebsite/sitemap.xml
